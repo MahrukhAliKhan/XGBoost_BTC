@@ -1,0 +1,11 @@
+fastapi==0.110.0
+uvicorn==0.27.0
+pandas==2.1.4
+numpy==1.26.3
+yfinance==0.2.37
+ta==0.11.0
+requests==2.32.3
+scikit-learn==1.3.2
+xgboost==1.7.6
+joblib==1.3.2
+

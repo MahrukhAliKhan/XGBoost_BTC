@@ -1,0 +1,67 @@
+## Task
+
+Build an XGBoost model that predicts whether BTC (or ETH) price will go **up or down** in the next 24 hours. Serve it via a FastAPI backend.
+
+---
+
+## Requirements
+
+### 1. Data
+
+- Fetch at least 1 year of historical OHLCV data (Open, High, Low, Close, Volume)
+- Use any public API (Binance, CoinGecko, Yahoo Finance, etc.)
+
+### 2. Feature Engineering
+
+- Create at least 5 technical indicators as features (e.g., RSI, MACD, Moving Averages, Bollinger Bands, momentum, volatility)
+- Explain why you chose them
+
+### 3. Target Variable
+
+- Define your target: price up or down after 24 hours
+- Explain your labeling logic
+
+### 4. Model
+
+- Use XGBoost classifier
+- Tune at least 3 hyperparameters
+- Explain your tuning approach
+
+### 5. Validation
+
+- Must use time-based split (no random shuffling)
+- Explain why this matters
+
+### 6. Evaluation
+
+- Report precision, recall, F1 for both classes
+- Confusion matrix
+- Discuss: would this model be usable in real trading? Why or why not?
+
+### 7. FastAPI Backend
+
+- Serve the trained model via FastAPI
+- Create endpoint(s) to get predictions
+- API should be testable (via Swagger UI, curl, or Postman)
+- Include clear instructions on how to run and test the API
+
+---
+
+## Deliverables
+
+- Python code (model training + API)
+- Trained model file
+- README with:
+    - Setup instructions
+    - How to run the API
+    - How to test the API
+    - Brief explanation of your approach
+
+## We're Looking For
+
+- Clean, readable code
+- Correct time-series validation
+- Thoughtful feature engineering
+- Honest evaluation (no inflated metrics)
+- Working API that can be tested
+- Clear communication of decisions
